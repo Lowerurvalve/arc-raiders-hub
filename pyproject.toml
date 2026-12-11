@@ -1,0 +1,17 @@
+[project]
+name = "arc-raiders-hub"
+version = "0.3.0"
+description = "Sample preset printer for ARC Raiders"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+arc-raiders-hub = "arc_raiders_hub.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# ej5z-dc14
