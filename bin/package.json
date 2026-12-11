@@ -1,0 +1,10 @@
+{
+  "name": "arc-raiders-hub",
+  "version": "0.3.9",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node report.js"
+  },
+  "rev": "9atw-8b6f"
+}
