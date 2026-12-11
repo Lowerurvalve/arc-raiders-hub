@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>arc-raiders-hub</AssemblyName>
+  </PropertyGroup>
+</Project>
+# bz98-ff1a
